@@ -432,7 +432,31 @@
           "url": "https://vkspeed.com/embed-sc1ndfhfiamg.html"
         }
       ]
+    },
+
+     {
+      "id": "episode-20",
+      "episode_number": 20,
+      "title": "Ep 20 | MTV Roadies Rebirth | Full Episode",
+      "thumbnail": "https://images.lifestyleasia.com/wp-content/uploads/sites/7/2026/09/28114028/roadies-feature.jpg?tr=w-1200,h-900",
+      "release_date": "2026-12-19",
+      "status": "available",
+      "iframe_links": [
+        {
+          "label": "Player 1",
+          "url": "https://vkspeed.com/embed-fh40ba5fqwnp.html"
+        },
+        {
+          "label": "Player 2",
+          "url": "https://upbolt.to/emb-sg6kg0gml6hz"
+        },
+        {
+          "label": "Player 3",
+          "url": "https://upbolt.to/emb-sg6kg0gml6hz"
+        }
+      ]
     }
+  
   
   ]
 }
