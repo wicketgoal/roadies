@@ -409,6 +409,29 @@
           "url": "https://upbolt.to/emb-ymwtytc8pmpx"
         }
       ]
+    },
+
+    {
+      "id": "episode-19",
+      "episode_number": 19,
+      "title": "Ep 19 | MTV Roadies Rebirth | Full Episode",
+      "thumbnail": "https://images.lifestyleasia.com/wp-content/uploads/sites/7/2026/09/28114028/roadies-feature.jpg?tr=w-1200,h-900",
+      "release_date": "2026-12-18",
+      "status": "available",
+      "iframe_links": [
+        {
+          "label": "Player 1",
+          "url": "https://vkspeed.com/embed-sc1ndfhfiamg.html"
+        },
+        {
+          "label": "Player 2",
+          "url": "https://upbolt.to/emb-kikqpiqrlrma"
+        },
+        {
+          "label": "Player 3",
+          "url": "https://vkspeed.com/embed-sc1ndfhfiamg.html"
+        }
+      ]
     }
   
   ]
